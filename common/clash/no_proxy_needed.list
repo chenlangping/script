@@ -68,3 +68,6 @@ DOMAIN-SUFFIX,halomt.com
 
 # 滴答清单
 DOMAIN-SUFFIX,dida365.com
+
+# 字节内部的airouter
+DOMAIN-SUFFIX,airouter.bytedance.net
