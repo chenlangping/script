@@ -1,0 +1,41 @@
+# Android Google 应用和 Drive 后台同步（由 🌐 Google服务 策略组引入）
+# 说明：Play 商店、Play 服务和服务框架由 Google.list 匹配；Chrome 已移出以便国内站点按域名规则分流。
+
+# Google 开关控制
+PROCESS-NAME,com.google.android.accessibility.switchaccess
+# 身份验证器（Google Authenticator）
+PROCESS-NAME,com.google.android.apps.authenticator2
+# 云端硬盘（Google Drive）
+PROCESS-NAME,com.google.android.apps.docs
+# 相册（Google Photos）
+PROCESS-NAME,com.google.android.apps.photos
+# Google One
+PROCESS-NAME,com.google.android.apps.subscriptions.red
+# 翻译（Google 翻译）
+PROCESS-NAME,com.google.android.apps.translate
+# Google 配置更新器
+PROCESS-NAME,com.google.android.configupdater
+# Gmail
+PROCESS-NAME,com.google.android.gm
+# Google 位置记录
+PROCESS-NAME,com.google.android.gms.location.history
+# Google
+PROCESS-NAME,com.google.android.googlequicksearchbox
+# Keep 记事（Google Keep）
+PROCESS-NAME,com.google.android.keep
+# Android 无障碍套件（TalkBack）
+PROCESS-NAME,com.google.android.marvin.talkback
+# Google 初始设置组件
+PROCESS-NAME,com.google.android.onetimeinitializer
+# Google 打印服务推荐
+PROCESS-NAME,com.google.android.printservice.recommendation
+# YouTube
+PROCESS-NAME,com.google.android.youtube
+# Google Play Services for AR
+PROCESS-NAME,com.google.ar.core
+# 智能镜头（Google Lens）
+PROCESS-NAME,com.google.ar.lens
+# Google Earth
+PROCESS-NAME,com.google.earth
+# Autosync（Google Drive 同步工具）
+PROCESS-NAME,com.ttxapps.drivesync

@@ -1,0 +1,17 @@
+# Android 端肯定走代理的海外应用包名（由 ✈️ 节点选择 策略组引入）
+# 说明：优先于国内 IP（GEOIP,CN）和 SteamCN 下载规则；Telegram 继续走下方分 DC 规则，不在此处写死。
+
+# GitHub
+PROCESS-NAME,com.github.android
+# Instagram
+PROCESS-NAME,com.instagram.android
+# X（原 Twitter）
+PROCESS-NAME,com.twitter.android
+# Steam
+PROCESS-NAME,com.valvesoftware.android.steam.community
+# V2EX
+PROCESS-NAME,com.vibe.v2ex
+# Health（Fitbit）
+PROCESS-NAME,com.fitbit.FitbitMobile
+# Services Info（Google Play 服务信息查看）
+PROCESS-NAME,com.weberdo.apps.serviceinfo
