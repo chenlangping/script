@@ -71,3 +71,8 @@ DOMAIN-SUFFIX,dida365.com
 
 # 字节内部的airouter
 DOMAIN-SUFFIX,airouter.bytedance.net
+
+# 国内三大运营商公网 IPv6 直连（避免同 Wi-Fi / 5G 下 WebRTC IPv6 P2P 绕美）
+IP-CIDR6,2408::/12,no-resolve
+IP-CIDR6,2409::/12,no-resolve
+IP-CIDR6,240e::/12,no-resolve
