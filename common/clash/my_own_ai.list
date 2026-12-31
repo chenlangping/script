@@ -9,5 +9,14 @@ DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,oaistatsig.com
 
-# Grok 网页及静态资源（包含 cdn.grok.com）
+# Grok / xAI 网页、API 及静态资源（包含 cdn.grok.com）
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+
+# 现代 AI 工具与 API 网关（归入 AI 专用策略组）
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,modelcontextprotocol.io
+

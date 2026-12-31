@@ -1,4 +1,4 @@
-# 强制走代理的部分
+# 强制走代理的部分（优先于 Apple 与 CN 分流）
 DOMAIN-SUFFIX,clashverge.dev
 DOMAIN-SUFFIX,zoom.earth
 
@@ -7,3 +7,14 @@ DOMAIN-SUFFIX,updf.com
 
 # vps监控
 DOMAIN-SUFFIX,vpsme.de
+
+# 上游订阅域名（避免客户端直连超时）
+DOMAIN-SUFFIX,is.domainforsub.work
+
+# geolocation-!cn 未收录的现代开发平台
+DOMAIN-SUFFIX,supabase.com
+DOMAIN-SUFFIX,supabase.co
+
+# 苹果开发者与 TestFlight（优先于 🍎 苹果服务 默认直连）
+DOMAIN,developer.apple.com
+DOMAIN,testflight.apple.com

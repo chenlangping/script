@@ -1,9 +1,9 @@
 # 不需要走代理的部分
+# 注：两台自建 VPS IP（179.255.122.249 / 198.35.47.102）已在 clash_remote_config.ini 顶部归入「🖥️ 远程服务器」
 IP-CIDR,138.128.215.250/32,no-resolve
-IP-CIDR,198.35.47.102/32,no-resolve
-IP-CIDR,179.255.122.249/32,no-resolve
 DOMAIN-SUFFIX,antfin-inc.com
 DOMAIN-SUFFIX,alicdn.com
+DOMAIN-SUFFIX,aliyun.com
 DOMAIN-SUFFIX,21cnjy.com
 DOMAIN-SUFFIX,cainiao.net
 DOMAIN-SUFFIX,deepseek.com
@@ -38,9 +38,16 @@ DOMAIN-SUFFIX,atk.pro
 # 浙里办相关
 DOMAIN-SUFFIX,zhelibuild.com
 
-# 字节
+# 字节及公司内网（置顶于 AI 进程规则之前，避免 Claude/Codex/Antigravity/agy 访问内网或国内服务被劫持出海）
 DOMAIN-SUFFIX,larkoffice.com
 DOMAIN-SUFFIX,byted.org
+DOMAIN-SUFFIX,bytedance.net
+DOMAIN-SUFFIX,bytedance-boe.net
+DOMAIN-SUFFIX,byteintl.net
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,lark-internal
+DOMAIN-SUFFIX,feishu.cn
+DOMAIN-SUFFIX,volcengine.com
 DOMAIN-SUFFIX,bytetech.info
 DOMAIN-SUFFIX,goofy.app
 DOMAIN-SUFFIX,jinritemai.com
@@ -49,7 +56,6 @@ DOMAIN,dataleap-global.tiktok-row.net
 
 # 飞书内网缓存与国内网页资源
 DOMAIN,bytedance.feishuapp.com
-DOMAIN,lark-update-cache.lark-internal
 DOMAIN,ipolyfill.edge-byted.com
 DOMAIN,meegoplg.larkofficepkg.com
 DOMAIN,lf-static.applogcdn.com
@@ -69,10 +75,8 @@ DOMAIN-SUFFIX,halomt.com
 # 滴答清单
 DOMAIN-SUFFIX,dida365.com
 
-# 字节内部的airouter
-DOMAIN-SUFFIX,airouter.bytedance.net
-
 # 国内三大运营商公网 IPv6 直连（避免同 Wi-Fi / 5G 下 WebRTC IPv6 P2P 绕美）
-IP-CIDR6,2408::/12,no-resolve
-IP-CIDR6,2409::/12,no-resolve
-IP-CIDR6,240e::/12,no-resolve
+# 联通 2408:8000::/20、移动 2409:8000::/20、电信 240e::/18
+IP-CIDR6,2408:8000::/20,no-resolve
+IP-CIDR6,2409:8000::/20,no-resolve
+IP-CIDR6,240e::/18,no-resolve

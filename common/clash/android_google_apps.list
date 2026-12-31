@@ -1,5 +1,11 @@
-# Android Google 应用和 Drive 后台同步（由 🌐 Google服务 策略组引入）
-# 说明：Play 商店、Play 服务和服务框架由 Google.list 匹配；Chrome 已移出以便国内站点按域名规则分流。
+# Android Google 核心框架、应用和 Drive 后台同步（由 🌐 Google服务 策略组引入）
+# 说明：迁移至 geosite/google.mrs 后，原 Google.list 中的 Play 核心包名统一在此维护；Chrome 保持移出以便国内站点按域名规则分流。
+
+# Google Play 商店、Play 服务、服务框架与 Play 游戏
+PROCESS-NAME,com.android.vending
+PROCESS-NAME,com.google.android.gms
+PROCESS-NAME,com.google.android.gsf
+PROCESS-NAME,com.google.android.play.games
 
 # Google 开关控制
 PROCESS-NAME,com.google.android.accessibility.switchaccess
